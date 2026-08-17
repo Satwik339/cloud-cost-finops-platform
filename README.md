@@ -35,4 +35,4 @@ cloud-cost-finops-platform/
 ├── Dockerfile
 ├── docker-compose.yml
 ├── .gitignore
-└── README.md
+└── README.mdgit add .
